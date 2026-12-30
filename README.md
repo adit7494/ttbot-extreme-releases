@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Your villages keep building, training and raiding while you do something else.</b><br>
-  A free desktop bot for TTWars with a real interface, several accounts and a very small footprint.
+  A desktop bot for TTWars with a real interface, several accounts and a very small footprint.
 </p>
 
 <p align="center">
@@ -151,14 +151,19 @@ TTBOT Extreme is written in Rust, and its window uses the web component already 
 **Windows warning:** the files are not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**, only if you downloaded the file from this page. To check a file, compare its SHA-256 with the one GitHub shows next to it on the release page:
 
 ```powershell
-Get-FileHash .\TTBOT.Extreme_0.2.0_x64-setup.exe
+Get-FileHash .\TTBOT.Extreme_0.2.1_x64-setup.exe
 ```
 
-### Start in three steps
+### Serial key
 
-1. Open the app and add an account: server address, a name, your game user name and password.
-2. Choose what the bot should do on the **Account** and **Village** pages.
-3. Press **Start bot**, and watch the first run on the **Browser** page.
+The bot runs only with a serial key. One key covers one computer and one login email, on any TTWars server, for the period it was issued for. To ask for a key, [open an issue](https://github.com/adit7494/ttbot-extreme-releases/issues/new/choose). Never post a password or a key in an issue.
+
+### Start in four steps
+
+1. Open the app and add an account: server address, a name, the email you sign in to the game with, and your password.
+2. Enter your serial key on the **Account** page.
+3. Choose what the bot should do on the **Account** and **Village** pages.
+4. Press **Start bot**, and watch the first run on the **Browser** page.
 
 ### Updates
 
@@ -170,13 +175,14 @@ Click the version number at the bottom left. The app shows what is new and insta
 
 - Accounts, settings and history are stored on your own PC.
 - Passwords are encrypted with Windows DPAPI, tied to your Windows user. They cannot be read after copying the data to another PC or user.
-- No analytics and no telemetry. The app connects to your game server, to GitHub to look for updates (you can turn that off), and to `api.ipify.org` only when you press **Test proxy**.
+- No analytics and no telemetry. The app connects to your game server, to GitHub to look for updates (you can turn that off), to `api.ipify.org` only when you press **Test proxy**, and to the license server `lic.brixapp.id`.
+- The license server receives your serial key, a hashed ID of your computer, your login email and the app version, when you activate and about every six hours after that. It never receives your password.
 - The bot drives your installed Google Chrome with a profile of its own, separate from your everyday browsing.
 
 ## Good to know before you start
 
 - **Bots can be against the rules of a game.** Using one may get your account restricted or banned. You decide, and you carry that risk.
-- **The app is young (version 0.2.0).** Not every action has been confirmed on a live server yet, especially those that move troops, spend resources or gold, or need the Gold Club. Start small and watch the first run.
+- **The app is young (version 0.2.1).** Not every action has been confirmed on a live server yet, especially those that move troops, spend resources or gold, or need the Gold Club. Start small and watch the first run.
 - **CAPTCHA and Cloudflare checks are never solved or bypassed.** The bot pauses and asks you to do it on the Browser page.
 - **Built for TTWars.** It is not made for the official Travian servers.
 - **Your PC has to stay on.** The bot runs on your computer, not in a cloud.
@@ -186,8 +192,8 @@ Click the version number at the bottom left. The app shows what is new and insta
 **Is there a bot for TTWars?**
 Yes. TTBOT Extreme is a Windows desktop bot made for TTWars: auto building, farm lists, oasis raids, troop training, resource sending and attack evading.
 
-**Is it free?**
-Yes, version 0.2.0 is free to download and use. See the [license](LICENSE).
+**Do I need a serial key?**
+Yes. From version 0.2.1 the download is open to everyone, but the bot runs only with a serial key. See [Serial key](#serial-key) and the [license](LICENSE).
 
 **Does it work on Mac, Linux or a phone?**
 No, only on Windows 10 and 11 (64-bit).
@@ -206,6 +212,6 @@ TTBOT Extreme is closed source. This repository holds the releases, this page an
 
 ## License and disclaimer
 
-© 2026 adit7494. All rights reserved. Free to use under the [TTBOT Extreme License](LICENSE); redistribution, resale and modification are not allowed. Open-source components are listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
+© 2026 adit7494. All rights reserved. Use is subject to the [TTBOT Extreme License](LICENSE) and needs a serial key; redistribution, resale and modification are not allowed. Open-source components are listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
 
 TTBOT Extreme is an independent project. It is not affiliated with, endorsed by or supported by TTWars or Travian Games GmbH. Travian is a trademark of Travian Games GmbH. Game names, graphics and other game content shown in the app and in the screenshots belong to their owners.
