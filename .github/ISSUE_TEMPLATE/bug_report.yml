@@ -1,0 +1,33 @@
+name: Something does not work
+description: Report a problem with TTBOT Extreme
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. **Do not post passwords, cookies, login details or screenshots that show them.**"
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom left of the app.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what the app did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Messages from the Activity page
+      description: Remove anything private first.
+      render: text

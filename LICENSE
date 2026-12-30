@@ -1,0 +1,72 @@
+TTBOT Extreme End User License Agreement
+
+Copyright (c) 2026 adit7494. All rights reserved.
+
+This agreement covers the TTBOT Extreme program, its installer, its portable
+package, its documentation and its artwork (together, "the Software"). The
+Software is licensed, not sold. It is closed-source, proprietary software. By
+downloading, installing or using it, you accept this agreement. If you do not
+accept it, do not use the Software.
+
+1. What you may do
+
+You may download the official releases published at
+https://github.com/adit7494/ttbot-extreme-releases, install them on computers
+you own or control, and use them free of charge. You may keep copies for your
+own backup.
+
+2. What you may not do
+
+Without prior written permission from the copyright holder you may not:
+
+   a. copy, publish, mirror, share or distribute the Software, apart from
+      linking to the official release page;
+   b. sell, rent, lease, sublicense or offer the Software as part of a paid
+      product or service;
+   c. modify, patch or create derivative works of the Software;
+   d. reverse engineer, decompile or disassemble the Software, except where the
+      law gives you that right and it cannot be waived;
+   e. remove or change any copyright, license or trademark notice;
+   f. present the Software, or a modified copy of it, as your own.
+
+3. Your responsibility
+
+The Software automates actions in an online game. Automation may break the
+rules of that game and may lead to restriction, loss or banning of your
+account. You are responsible for how you use the Software, for following the
+rules and laws that apply to you, and for every account you use it with.
+
+4. Third-party components and content
+
+The Software includes open-source components. Each remains under its own
+license, listed in THIRD_PARTY_NOTICES.md, and nothing in this agreement limits
+your rights under those licenses.
+
+TTBOT Extreme is an independent project. It is not affiliated with, endorsed by
+or supported by TTWars or Travian Games GmbH. Names, graphics and other content
+of those games belong to their owners, and this agreement grants you no rights
+in them.
+
+5. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. THERE IS NO PROMISE THAT
+IT WILL KEEP WORKING WITH ANY GAME SERVER.
+
+6. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, INCLUDING
+LOSS OF DATA, GAME ACCOUNTS, IN-GAME ITEMS, CURRENCY OR PROFIT, ARISING FROM
+THE USE OF, OR INABILITY TO USE, THE SOFTWARE.
+
+7. End of the license
+
+This license ends automatically if you break it. When it ends, you must stop
+using the Software and delete your copies. Sections 2 to 6 continue to apply.
+
+8. Changes
+
+A later release may come with an updated agreement. The agreement that comes
+with a release applies to that release.
