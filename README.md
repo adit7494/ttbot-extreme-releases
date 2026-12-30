@@ -151,7 +151,7 @@ TTBOT Extreme is written in Rust, and its window uses the web component already 
 **Windows warning:** the files are not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**, only if you downloaded the file from this page. To check a file, compare its SHA-256 with the one GitHub shows next to it on the release page:
 
 ```powershell
-Get-FileHash .\TTBOT.Extreme_0.2.1_x64-setup.exe
+Get-FileHash .\TTBOT.Extreme_0.2.2_x64-setup.exe
 ```
 
 ### Serial key
@@ -182,7 +182,7 @@ Click the version number at the bottom left. The app shows what is new and insta
 ## Good to know before you start
 
 - **Bots can be against the rules of a game.** Using one may get your account restricted or banned. You decide, and you carry that risk.
-- **The app is young (version 0.2.1).** Not every action has been confirmed on a live server yet, especially those that move troops, spend resources or gold, or need the Gold Club. Start small and watch the first run.
+- **The app is young (version 0.2.2).** Not every action has been confirmed on a live server yet, especially those that move troops, spend resources or gold, or need the Gold Club. Start small and watch the first run.
 - **CAPTCHA and Cloudflare checks are never solved or bypassed.** The bot pauses and asks you to do it on the Browser page.
 - **Built for TTWars.** It is not made for the official Travian servers.
 - **Your PC has to stay on.** The bot runs on your computer, not in a cloud.
