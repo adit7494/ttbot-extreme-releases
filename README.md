@@ -57,7 +57,8 @@ A serial key is required to run the bot. Every plan has every feature, on every 
 - Plans are prepaid. Nothing renews by itself.
 - The time starts when the key is first activated.
 - One key works on one PC with one TTWars login email (on any TTWars server). Accounts that use another login email need another key.
-- Buy a key or ask for a trial on Telegram: [t.me/brixelapp](https://t.me/brixelapp).
+- Buy a key at [ttwars-extreme.brixapp.id/buy](https://ttwars-extreme.brixapp.id/buy): pay with PayPal, and the key appears right away. The same page adds time to a key you already have.
+- For a trial, or to pay with QRIS in Indonesia, write on Telegram: [t.me/brixelapp](https://t.me/brixelapp).
 - Prices and details: [ttwars-extreme.brixapp.id](https://ttwars-extreme.brixapp.id).
 - To move a license to another PC or email yourself, once every 7 days, use [ttwars-extreme.brixapp.id/license](https://ttwars-extreme.brixapp.id/license).
 
