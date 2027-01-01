@@ -45,11 +45,11 @@ A TTWars village never stops needing attention. A building finishes at 3 a.m., t
 
 ## Price and license key
 
-A serial key is required to run the bot. Every plan has every feature, on every TTWars server.
+A serial key is required to run the bot. Every paid plan has every feature, on every TTWars server.
 
 | Plan | Price |
 | --- | ---: |
-| Trial, 1 hour | Free, once per PC and email |
+| Trial, 4 hours | Free, once per PC and email: 1 hour with every feature, then 3 hours of the basics |
 | 7 days | $4 |
 | 30 days | $9 |
 | 90 days | $22 |
@@ -57,11 +57,11 @@ A serial key is required to run the bot. Every plan has every feature, on every 
 - Plans are prepaid. Nothing renews by itself.
 - The time starts when the key is first activated.
 - One key works on one PC with one TTWars login email (on any TTWars server). Accounts that use another login email need another key.
-- Buy a key at [ttwars-extreme.brixapp.id/buy](https://ttwars-extreme.brixapp.id/buy): pay with PayPal, and the key appears right away. The same page adds time to a key you already have.
-- In Indonesia, you can pay with QRIS: the [Buy page](https://ttwars-extreme.brixapp.id/buy) shows the QR code with the amount in rupiah. After you pay, send your proof of payment on Telegram.
-- For a trial, write on Telegram: [t.me/brixelapp](https://t.me/brixelapp).
-- Prices and details: [ttwars-extreme.brixapp.id](https://ttwars-extreme.brixapp.id).
-- To move a license to another PC or email yourself, once every 7 days, use [ttwars-extreme.brixapp.id/license](https://ttwars-extreme.brixapp.id/license).
+- Buy a key at [ttbot.brixapp.id/buy](https://ttbot.brixapp.id/buy): pay with PayPal, and the key appears right away. The same page adds time to a key you already have.
+- In Indonesia, you can pay with QRIS: the [Buy page](https://ttbot.brixapp.id/buy) shows the QR code with the amount in rupiah. After you pay, send your proof of payment on Telegram.
+- The trial needs no message: open the **License** page in the app and press **Try free for 4 hours** (version 0.3.0 or newer).
+- Prices and details: [ttbot.brixapp.id](https://ttbot.brixapp.id).
+- To move a license to another PC or email yourself, once every 7 days, use [ttbot.brixapp.id/license](https://ttbot.brixapp.id/license).
 
 ## Key features
 
@@ -211,7 +211,7 @@ Get-FileHash .\TTBOT.Extreme_0.2.32_x64-setup.exe
 ### Start in four steps
 
 1. Open the app and add your account (server address, nickname, login email, and password). The login must be an email address.
-2. On the **Account** page, paste your serial key in the license box of the account and press **Activate**.
+2. On the **License** page, press **Try free for 4 hours**, or paste your serial key and press **Activate**.
 3. Configure automation on the **Account**, **Village**, **Farm**, and **Military** pages.
 4. Press **Start bot**, and watch the run live on the **Browser** page.
 
@@ -228,7 +228,7 @@ Click the version number at the bottom left. TTBOT Extreme shows the changelog i
 - No analytics.
 - Uses your installed Google Chrome with an isolated profile per account, separate from everyday browsing.
 
-**What is sent to the license server.** To check your license, the app sends the following to the seller's license server when a key is activated and about once an hour while the app is open: the license key, a hash that identifies your PC, the login email, the app version, and the game server and player name of each account that uses that email. Passwords, cookies, and proxies are never sent.
+**What is sent to the license server.** To check your license, the app sends the following to the seller's license server when the trial is started or a key is activated, and about once an hour while the app is open: the license key, a hash that identifies your PC, the login email, the app version, and the game server and player name of each account that uses that email. Passwords, cookies, and proxies are never sent.
 
 The app also asks GitHub for new versions.
 
@@ -245,10 +245,10 @@ The app also asks GitHub for new versions.
 ## FAQ
 
 **Is it free?**
-No. There is a free 1-hour trial (once per PC and email), then you need a prepaid serial key. See [Price and license key](#price-and-license-key).
+No. There is a free 4-hour trial (once per PC and email, the first hour with every feature), then you need a prepaid serial key. See [Price and license key](#price-and-license-key).
 
 **Can I move my license to another PC?**
-Yes. You can move a license to another PC or login email yourself, once every 7 days, at [ttwars-extreme.brixapp.id/license](https://ttwars-extreme.brixapp.id/license).
+Yes. You can move a license to another PC or login email yourself, once every 7 days, at [ttbot.brixapp.id/license](https://ttbot.brixapp.id/license).
 
 **What happens when my key runs out?**
 The bot stops at its next task. Your accounts, settings, and history stay. Renewing keeps the same key.
