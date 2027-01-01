@@ -5,8 +5,8 @@
 <h1 align="center">TTBOT Extreme: the TTWars bot for Windows</h1>
 
 <p align="center">
-  <b>Your villages keep building, training and raiding while you do something else.</b><br>
-  A multi-account desktop automation app for TTWars with a native interface and a small footprint.
+  <b>Rounds last days. Your villages shouldn't wait for you.</b><br>
+  TTBOT Extreme is a TTWars bot for Windows. It builds, farms, trains and defends while you sleep, work or play something else.
 </p>
 
 <p align="center">
@@ -21,9 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="#price-and-license-key"><b>Price</b></a> ·
+  <a href="https://ttbot.brixapp.id"><b>Website</b></a> ·
   <a href="#download-and-install"><b>Download</b></a> ·
+  <a href="https://ttbot.brixapp.id/guides">Guides</a> ·
   <a href="#key-features">Features</a> ·
+  <a href="#free-trial-and-license-key">Free trial</a> ·
   <a href="#light-on-your-pc">RAM and CPU</a> ·
   <a href="#good-to-know-before-you-start">Good to know</a> ·
   <a href="#faq">FAQ</a>
@@ -43,27 +45,35 @@ A TTWars village never stops needing attention. A building finishes at 3 a.m., t
 - **Run multiple accounts.** Separate login, settings, proxy, and Chrome profile per account.
 - **Small footprint.** Built with Rust and Tauri, with a live CPU and RAM readout in the bottom-right status bar ([measured](#light-on-your-pc)).
 
-## Price and license key
+## Free trial and license key
 
-A serial key is required to run the bot. Every paid plan has every feature, on every TTWars server.
+A serial key is required to run the bot. To try it, open the **License** page in the app and press **Try free for 4 hours**: the app creates the trial key by itself, once per computer and login email (version 0.3.0 or newer). The first hour has every feature, the next three the basic ones.
 
-| Plan | Price |
-| --- | ---: |
-| Trial, 4 hours | Free, once per PC and email: 1 hour with every feature, then 3 hours of the basics |
-| 7 days | $4 |
-| 30 days | $9 |
-| 90 days | $22 |
+| Feature | Free trial | With a key |
+| --- | --- | --- |
+| Login, sync and the Browser page | Included | Included |
+| Reports, messages and attack alerts | Included | Included |
+| Building queue and instant finish | Included | Included |
+| Troop training | Included | Included |
+| Hero adventures and care | Included | Included |
+| Daily rewards and quests | Included | Included |
+| Sleep schedule and auto refresh | Included | Included |
+| Farm lists and oasis raids | First hour only | Included |
+| Evade, recall and reinforcements | First hour only | Included |
+| Catapult | First hour only | Included |
+| Wonder mode | First hour only | Included |
+| Map, target search and auto settle | First hour only | Included |
+| NPC, trade routes and sending resources | First hour only | Included |
+| Celebrations, Smithy and Academy | First hour only | Included |
 
-- Plans are prepaid. Nothing renews by itself.
-- The time starts when the key is first activated.
+- Your settings are kept when the first hour ends.
 - One key works on one PC with one TTWars login email (on any TTWars server). Accounts that use another login email need another key.
-- Buy a key at [ttbot.brixapp.id/buy](https://ttbot.brixapp.id/buy): pay with PayPal, and the key appears right away. The same page adds time to a key you already have.
-- In Indonesia, you can pay with QRIS: the [Buy page](https://ttbot.brixapp.id/buy) shows the QR code with the amount in rupiah. After you pay, send your proof of payment on Telegram.
-- The trial needs no message: open the **License** page in the app and press **Try free for 4 hours** (version 0.3.0 or newer).
-- Prices and details: [ttbot.brixapp.id](https://ttbot.brixapp.id).
 - To move a license to another PC or email yourself, once every 7 days, use [ttbot.brixapp.id/license](https://ttbot.brixapp.id/license).
+- Get a key on [ttbot.brixapp.id](https://ttbot.brixapp.id/pro).
 
 ## Key features
+
+Every feature has a [guide on the website](https://ttbot.brixapp.id/guides).
 
 ### Build automatically
 
@@ -156,6 +166,7 @@ Compare population, role, active construction, warehouse/granary fill, culture p
 - **Built-in Browser view** to monitor or take over the bot's Chrome window
 - **Live app CPU and RAM monitor** in the bottom-right status bar
 - **Windows notifications and system tray** for incoming attacks, CAPTCHAs, and status alerts
+- **License page** with every login, its status and the time left
 - **Bulk account importer** with per-login proxy support and one-click proxy test
 
 ![Map search for croppers, oases and inactive players](assets/screenshots/map.png)
@@ -205,7 +216,7 @@ TTBOT Extreme is written in Rust, and its window uses Microsoft Edge WebView2 al
 **Windows SmartScreen notice:** binaries are not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info → Run anyway** only if downloaded from this repository. Verify file integrity against the SHA-256 hash on the release page:
 
 ```powershell
-Get-FileHash .\TTBOT.Extreme_0.2.32_x64-setup.exe
+Get-FileHash .\TTBOT.Extreme_*_x64-setup.exe
 ```
 
 ### Start in four steps
@@ -244,8 +255,8 @@ The app also asks GitHub for new versions.
 
 ## FAQ
 
-**Is it free?**
-No. There is a free 4-hour trial (once per PC and email, the first hour with every feature), then you need a prepaid serial key. See [Price and license key](#price-and-license-key).
+**Can I try it first?**
+Yes. There is a free 4-hour trial, once per PC and login email, with every feature in the first hour. See [Free trial and license key](#free-trial-and-license-key).
 
 **Can I move my license to another PC?**
 Yes. You can move a license to another PC or login email yourself, once every 7 days, at [ttbot.brixapp.id/license](https://ttbot.brixapp.id/license).
