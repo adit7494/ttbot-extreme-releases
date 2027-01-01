@@ -203,7 +203,7 @@ TTBOT Extreme is written in Rust, and its window uses Microsoft Edge WebView2 al
 **Windows SmartScreen notice:** binaries are not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info → Run anyway** only if downloaded from this repository. Verify file integrity against the SHA-256 hash on the release page:
 
 ```powershell
-Get-FileHash .\TTBOT.Extreme_0.2.31_x64-setup.exe
+Get-FileHash .\TTBOT.Extreme_0.2.32_x64-setup.exe
 ```
 
 ### Start in four steps
